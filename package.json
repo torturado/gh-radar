@@ -1,0 +1,36 @@
+{
+  "name": "gh-radar",
+  "version": "0.1.0",
+  "description": "Read-only GitHub issue and PR radar CLI.",
+  "type": "module",
+  "bin": {
+    "gh-radar": "./dist/cli/index.js"
+  },
+  "scripts": {
+    "build": "tsup && chmod +x dist/cli/index.js",
+    "test": "vitest run",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "dev": "tsx src/cli/index.ts"
+  },
+  "dependencies": {
+    "@octokit/rest": "^22.0.1",
+    "better-sqlite3": "^12.9.0",
+    "commander": "^14.0.3",
+    "yaml": "^2.8.3",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^25.6.0",
+    "eslint": "^10.2.1",
+    "tsup": "^8.5.1",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.59.0",
+    "vitest": "^4.1.5"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

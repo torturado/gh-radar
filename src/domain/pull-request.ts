@@ -1,0 +1,20 @@
+export type PullRequestRecord = {
+  repo: string;
+  number: number;
+  title: string;
+  body: string;
+  state: string;
+  user_login: string;
+  html_url: string;
+  created_at: string;
+  updated_at: string;
+  merged_at?: string | null;
+  additions: number;
+  deletions: number;
+  changed_files: number;
+  file_paths_json: string;
+  checks_state: "success" | "failure" | "pending" | "unknown";
+  risk_score: number;
+  risk_label: "Low" | "Medium" | "High";
+  risk_reasons_json: string;
+};
